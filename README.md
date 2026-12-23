@@ -34,11 +34,6 @@ I am a passionate Electronics Engineering student with a strong focus on bridgin
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Variable62&show_icons=true&theme=tokyonight" alt="Adisorn's GitHub Stats" />
-</p>
 
 <p align="center">
   <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Variable62&layout=compact&theme=tokyonight&hide_border=true&hide=fsharp,f%23" alt="Top Languages" />
