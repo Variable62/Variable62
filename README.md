@@ -3,8 +3,6 @@
 
 I am a passionate Electronics Engineering student with a strong focus on bridging the gap between software and hardware. I love exploring the intricacies of embedded systems and designing efficient electronic solutions.
 
----
-
 ### 🛠️ Specialized In
 
 * **Embedded Systems:** Firmware development and hardware integration.
